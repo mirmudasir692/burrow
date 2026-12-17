@@ -1,6 +1,5 @@
 package utils
 
-var POST_ALIAS = make(map[string]string)
 var WORD_LIST = []string{
 	"amber", "ancient", "apricot", "arrow", "aspen", "aurora",
 	"autumn", "badger", "bamboo", "barn", "basil", "beacon",

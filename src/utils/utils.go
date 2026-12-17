@@ -86,10 +86,3 @@ func GenerateSubdomain() (string, error) {
 	}
 	return wordsFromID(id), nil
 }
-func BindPortWithUrl(port int, url string) {
-	POST_ALIAS[url] = fmt.Sprintf("%d", port)
-	fmt.Println(POST_ALIAS)
-}
-func UnbindPortWithUrl() {
-	POST_ALIAS = make(map[string]string)
-}
